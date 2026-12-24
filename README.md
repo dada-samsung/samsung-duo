@@ -1,5 +1,9 @@
 # Samsung Duo
 
+[![Build DuoLauncher APK](https://github.com/dada-samsung/samsung-duo/actions/workflows/build.yml/badge.svg)](https://github.com/dada-samsung/samsung-duo/actions/workflows/build.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/dada-samsung/samsung-duo?include_prereleases)](https://github.com/dada-samsung/samsung-duo/releases)
+
 A native Android launcher built around a right-side dock and a home screen that makes room when you unfold your phone.
 
 **Experimental Fold beta · Android 12 or later.** The primary physical test device is a Galaxy Fold8 running Android 17. Emulator coverage supplements that device; it does not establish compatibility with every foldable. Google Discover depends on the installed Google app and device support for activity embedding. See the [tested environments and remaining checks](docs/public-release.md#beta-0150-beta01-validation).
