@@ -733,6 +733,7 @@ fun LauncherScreen(
                     )
                 }
             }
+            DynamicIsland(deviceStatus)
             ControlCenterOverlay(
                 visible = controlCenterOpen,
                 deviceStatus = deviceStatus,
