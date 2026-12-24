@@ -1,4 +1,4 @@
-# Duo Launcher
+# Samsung Duo
 
 A native Android launcher built around a right-side dock and a home screen that makes room when you unfold your phone.
 
@@ -27,11 +27,11 @@ Android still controls the lock screen, notification panels, recents, and system
 ## Install and try it
 
 1. Download the signed APK from this repository's Releases section. Read its tested-device notes and known issues.
-2. Open the APK, allow installation from that source if Android asks, and open **Duo Launcher**.
-3. Try the layout before choosing **Set as home app**. Select Duo Launcher in Android's Home app settings when ready.
+2. Open the APK, allow installation from that source if Android asks, and open **Samsung Duo**.
+3. Try the layout before choosing **Set as home app**. Select Samsung Duo in Android's Home app settings when ready.
 4. Long press an empty Home cell or the narrow wallpaper margin beside a full grid to add widgets or **Customize launcher**. Help is available from customization.
 
-To switch back, open Android **Settings → Apps → Default apps → Home app** and select your previous launcher. Vendor labels may differ. Installing Duo does not automatically select it as Home.
+To switch back, open Android **Settings → Apps → Default apps → Home app** and select your previous launcher. Vendor labels may differ. Installing Samsung Duo does not automatically select it as Home.
 
 Normal beta updates install over the existing beta with the same signing key. Uninstalling or clearing storage removes the saved layout and widget bindings. A differently signed developer/debug build cannot be updated directly by the public APK; see [release and update notes](docs/public-release.md).
 

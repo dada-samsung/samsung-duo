@@ -1,5 +1,5 @@
 <resources>
-    <string name="dune_wallpaper_description">Duo 沙丘壁纸，专为你的屏幕尺寸适配。</string>
-    <string name="shade_service_label">Duo 桌面下拉手势</string>
+    <string name="dune_wallpaper_description">Samsung Duo 沙丘壁纸，专为你的屏幕尺寸适配。</string>
+    <string name="shade_service_label">Samsung Duo 桌面下拉手势</string>
     <string name="shade_service_description">用于通过主屏幕手势打开系统通知栏和快捷设置面板。不会读取屏幕内容，也不会监控其他应用。</string>
 </resources>

@@ -249,7 +249,7 @@ internal fun VisualWidgetPicker(
                     }
                 }
                 if (words.isEmpty() && selectedProfile.isPersonal) {
-                    item("duo-widgets") { Text("Duo双屏桌面", style = MaterialTheme.typography.titleMedium,
+                    item("duo-widgets") { Text("Samsung Duo", style = MaterialTheme.typography.titleMedium,
                         modifier = Modifier.padding(top = 10.dp, start = 4.dp)) }
                     items(listOf(CLOCK_WIDGET to "时钟", DATE_WIDGET to "日期", INFO_WIDGET to "小组件面板"),
                         key = { "builtin-${it.first}" }) { (id, label) ->

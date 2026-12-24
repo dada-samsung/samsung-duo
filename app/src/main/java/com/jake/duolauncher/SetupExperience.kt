@@ -91,7 +91,7 @@ internal fun FirstRunSetupSheet(
             }
             Spacer(Modifier.width(16.dp))
             Column(Modifier.weight(1f)) {
-                Text("欢迎使用 Duo", style = MaterialTheme.typography.headlineSmall)
+                Text("欢迎使用 Samsung Duo", style = MaterialTheme.typography.headlineSmall)
                 Text(
                     "专为折叠屏内外双屏打造的简约主屏幕。",
                     style = MaterialTheme.typography.bodyMedium,
