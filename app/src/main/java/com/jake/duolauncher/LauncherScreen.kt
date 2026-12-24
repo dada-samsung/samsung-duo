@@ -733,6 +733,7 @@ fun LauncherScreen(
                     )
                 }
             }
+            if (state.verticalStatus) IosStatusBar(deviceStatus, Modifier.align(Alignment.TopCenter))
             DynamicIsland(deviceStatus)
             ControlCenterOverlay(
                 visible = controlCenterOpen,

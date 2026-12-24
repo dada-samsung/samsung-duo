@@ -416,8 +416,14 @@ private fun ControlCenterBody(deviceStatus: DeviceStatus, onDismiss: () -> Unit)
             }
             onDismiss()
         }
-        ToggleButton(Icons.Rounded.Lock, "锁定", false, Color(0xFF8E8E93)) {
-            openSettings(Settings.ACTION_SECURITY_SETTINGS)
+        ToggleButton(Icons.Rounded.Lock, "锁屏", false, Color(0xFF8E8E93)) {
+            runCatching {
+                context.startActivity(
+                    Intent(context, LockScreenActivity::class.java)
+                        .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+                )
+            }
+            onDismiss()
         }
     }
 }
